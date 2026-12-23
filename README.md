@@ -104,7 +104,24 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Phonepe Agentic Access](https://apis.io/agentic-access/phonepe/phonepe-agentic-access/)
+- [PhonePe Agentic Access](https://apis.io/agentic-access/phonepe/phonepe-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [CheckoutRequest](https://apis.io/schemas/phonepe/phonepe-checkout-request/)
+- [CheckoutResponse](https://apis.io/schemas/phonepe/phonepe-checkout-response/)
+- [OrderStatusResponse](https://apis.io/schemas/phonepe/phonepe-order-status-response/)
+- [RefundRequest](https://apis.io/schemas/phonepe/phonepe-refund-request/)
+- [RefundResponse](https://apis.io/schemas/phonepe/phonepe-refund-response/)
+- [RefundStatusResponse](https://apis.io/schemas/phonepe/phonepe-refund-status-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Phonepe Context](https://apis.io/jsonld/phonepe/phonepe-context/)
 
 #### Collections (4)
 
@@ -115,54 +132,74 @@ Postman and Open Collection request collections.
 - [PhonePe Payment Gateway Checkout Order Status API](https://apis.io/collections/phonepe/open-phonepe-order-status-api/)
 - [PhonePe Payment Gateway Checkout Refunds API](https://apis.io/collections/phonepe/open-phonepe-refunds-api/)
 
+#### Overlays (3)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [PhonePe Checkout Api Phrasing Overlay](https://apis.io/overlays/phonepe/phonepe-checkout-api-phrasing-overlay/)
+- [PhonePe Order Status Api Phrasing Overlay](https://apis.io/overlays/phonepe/phonepe-order-status-api-phrasing-overlay/)
+- [PhonePe Refunds Api Phrasing Overlay](https://apis.io/overlays/phonepe/phonepe-refunds-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [PhonePe API Rules](https://apis.io/rules/phonepe/phonepe-rules/)
+
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Phonepe Authentication](https://apis.io/security/phonepe/phonepe-authentication/)
-- [Phonepe Domain Security](https://apis.io/security/phonepe/phonepe-domain-security/)
-- [Phonepe Vulnerability Disclosure](https://apis.io/security/phonepe/phonepe-vulnerability-disclosure/)
+- [PhonePe Authentication](https://apis.io/security/phonepe/phonepe-authentication/)
+- [PhonePe Domain Security](https://apis.io/security/phonepe/phonepe-domain-security/)
+- [PhonePe Vulnerability Disclosure](https://apis.io/security/phonepe/phonepe-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Phonepe Plans Pricing](https://apis.io/plans/phonepe/phonepe-plans-pricing/)
+- [PhonePe Plans Pricing](https://apis.io/plans/phonepe/phonepe-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Phonepe Rate Limits](https://apis.io/rate-limits/phonepe/phonepe-rate-limits/)
+- [PhonePe Rate Limits](https://apis.io/rate-limits/phonepe/phonepe-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Phonepe Finops](https://apis.io/finops/phonepe/phonepe-finops/)
+- [PhonePe Finops](https://apis.io/finops/phonepe/phonepe-finops/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.phonepe.com/business-solutions/)
+- [Website](https://www.phonepe.com/)
 - [Documentation](https://developer.phonepe.com/)
+- [Getting started](https://business.phonepe.com/articles/how-to-choose-a-payment-gateway-for-your-small-business)
+- [Pricing](https://business.phonepe.com/payment-gateway/pricing)
+- [Sign up](https://business.phonepe.com/register?utm_source=pp_website_organic_redirect)
+- [Support](https://help.phonepe.com/)
 - [Blog](https://www.phonepe.com/press/)
+- [Terms of service](https://www.phonepe.com/terms-conditions/)
+- [Privacy policy](https://www.phonepe.com/privacy-policy/)
 
 ## API Evangelist rating
 
-**Kin Score 24.7** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 28.9** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 60.7 |
-| Contract quality | 50.6 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Contract quality | 57.1 |
+| Contract governance | 13.6 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 23.8 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
-**Agent readiness 19.6** — agent-aware
+**Agent readiness 20.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -185,6 +222,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 16.1** — Payments
 
